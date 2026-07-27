@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security Gear Shop - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="header"></div>
+<script src="js/components.js"></script>
+<script>renderHeader('shop');</script>
+
+<main>
+
+<section class="page-hero">
+  <div style="position:absolute;inset:0;overflow:hidden">
+    <video autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover">
+      <source src="shop.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="slide-overlay"></div>
+  <div class="container">
+    <h1>Security <span>Shop</span></h1>
+    <p>Premium, certified hardware ready for integration and professional installation.</p>
+    <div class="breadcrumb"><a href="index.html">Home</a> Shop</div>
+  </div>
+</section>
+
+<section class="shop-section">
+  <div class="container">
+    <div style="display:flex;gap:12px;justify-content:center;margin-bottom:40px;flex-wrap:wrap">
+      <button class="btn btn-primary" style="font-size:13px;padding:8px 20px" onclick="filterShop('all')">All Products</button>
+      <button class="btn btn-outline" style="font-size:13px;padding:8px 20px" onclick="filterShop('cameras')">Cameras</button>
+      <button class="btn btn-outline" style="font-size:13px;padding:8px 20px" onclick="filterShop('locks')">Locks &amp; Access</button>
+      <button class="btn btn-outline" style="font-size:13px;padding:8px 20px" onclick="filterShop('sensors')">Sensors</button>
+      <button class="btn btn-outline" style="font-size:13px;padding:8px 20px" onclick="filterShop('hubs')">Hubs &amp; Kits</button>
+    </div>
+    <div class="shop-grid">
+      <div class="featured-car-card" data-cat="cameras">
+        <div class="featured-car-img">
+          <img src="image/pic1.webp" alt="AI Outdoor Smart Camera Pro">
+        </div>
+        <div class="featured-car-body">
+          <h3>AI Outdoor Smart Camera Pro</h3>
+          <p>4K resolution, color night vision, and human-detection analytics. IP67 weather-rated.</p>
+          <div class="price" style="font-size:24px;font-weight:800;color:#0066ff;margin-bottom:15px">$249</div>
+          <a href="404.html" class="btn btn-primary">Book Installation</a>
+        </div>
+      </div>
+
+      <div class="featured-car-card" data-cat="locks">
+        <div class="featured-car-img">
+          <img src="image/pic2.webp" alt="Smart Biometric Door Lock">
+        </div>
+        <div class="featured-car-body">
+          <h3>Smart Biometric Door Lock</h3>
+          <p>Grade-1 deadbolt featuring fingerprint scanning, encrypted numeric keypad, and Bluetooth backup.</p>
+          <div class="price" style="font-size:24px;font-weight:800;color:#0066ff;margin-bottom:15px">$299</div>
+          <a href="404.html" class="btn btn-primary">Book Installation</a>
+        </div>
+      </div>
+
+      <div class="featured-car-card" data-cat="hubs">
+        <div class="featured-car-img">
+          <img src="image/pic3.webp" alt="Premium Smart Security Hub">
+        </div>
+        <div class="featured-car-body">
+          <h3>Premium Smart Security Hub</h3>
+          <p>Central command console with 7" touchscreen panel, backup cellular connection, and battery block.</p>
+          <div class="price" style="font-size:24px;font-weight:800;color:#0066ff;margin-bottom:15px">$199</div>
+          <a href="404.html" class="btn btn-primary">Book Installation</a>
+        </div>
+      </div>
+
+      <div class="featured-car-card" data-cat="cameras">
+        <div class="featured-car-img">
+          <img src="image/pic4.webp" alt="Smart Video Doorbell">
+        </div>
+        <div class="featured-car-body">
+          <h3>Smart Video Doorbell</h3>
+          <p>HD video doorbell with 2-way talk intercom, motion detection zones, and cloud clip logs.</p>
+          <div class="price" style="font-size:24px;font-weight:800;color:#0066ff;margin-bottom:15px">$149</div>
+          <a href="404.html" class="btn btn-primary">Book Installation</a>
+        </div>
+      </div>
+
+      <div class="featured-car-card" data-cat="sensors">
+        <div class="featured-car-img">
+          <img src="image/pic5.webp" alt="Wireless Motion Sensors (4-Pack)">
+        </div>
+        <div class="featured-car-body">
+          <h3>Wireless Motion Sensors (4-Pack)</h3>
+          <p>Adhesive door/window contact sensors linked directly to the central security hub.</p>
+          <div class="price" style="font-size:24px;font-weight:800;color:#0066ff;margin-bottom:15px">$89</div>
+          <a href="404.html" class="btn btn-primary">Book Installation</a>
+        </div>
+      </div>
+
+      <div class="featured-car-card" data-cat="hubs">
+        <div class="featured-car-img">
+          <img src="image/pic6.webp" alt="Outdoor Smart Floodlight Kit">
+        </div>
+        <div class="featured-car-body">
+          <h3>Outdoor Smart Floodlight Kit</h3>
+          <p>High-lumen LED floodlight integrated with motion activation and siren trigger capabilities.</p>
+          <div class="price" style="font-size:24px;font-weight:800;color:#0066ff;margin-bottom:15px">$149</div>
+          <a href="404.html" class="btn btn-primary">Book Installation</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:80px 0;background:#f8f8f8">
+  <div class="container">
+    <h2 class="section-heading reveal">Why Buy From <span>SMARTS Security</span></h2>
+    <div class="about-features">
+      <div class="about-feature reveal">
+        <div class="icon"><i class="fas fa-certificate"></i></div>
+        <h4>Certified Hardware</h4>
+        <p>Every product is UL-listed, FCC-certified, and backed by our 3-year manufacturer warranty.</p>
+      </div>
+      <div class="about-feature reveal reveal-delay-1">
+        <div class="icon"><i class="fas fa-truck-fast"></i></div>
+        <h4>Free Shipping</h4>
+        <p>Complimentary ground shipping on all orders over $100. Express delivery available for urgent needs.</p>
+      </div>
+      <div class="about-feature reveal reveal-delay-2">
+        <div class="icon"><i class="fas fa-tools"></i></div>
+        <h4>Professional Installation</h4>
+        <p>Certified technicians install and configure your system for optimal performance on the same day.</p>
+      </div>
+      <div class="about-feature reveal reveal-delay-3">
+        <div class="icon"><i class="fas fa-headset"></i></div>
+        <h4>Lifetime Support</h4>
+        <p>Free phone and remote support for the life of your system. No hidden fees, no subscriptions required.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter-section">
+  <div class="container">
+    <h2 class="reveal">Stay <span>Updated</span></h2>
+    <p class="reveal reveal-delay-1">Subscribe to get exclusive deals, new product launches, and smart security tips delivered to your inbox.</p>
+    <form class="newsletter-form reveal reveal-delay-2">
+      <input type="email" placeholder="Enter your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<script>
+function filterShop(cat){
+  var cards=document.querySelectorAll('.shop-grid .featured-car-card');
+  cards.forEach(function(c){c.style.display=(cat==='all'||c.dataset.cat===cat)?'':'none'});
+  var btns=document.querySelectorAll('.shop-section .btn');
+  btns.forEach(function(b){b.classList.remove('btn-primary');b.classList.add('btn-outline')});
+  event.target.classList.remove('btn-outline');event.target.classList.add('btn-primary');
+}
+</script>
+
+</main>
+
+<div id="footer"></div>
+<script>renderFooter();</script>
+<script src="js/script.js"></script>
+</body>
+</html>

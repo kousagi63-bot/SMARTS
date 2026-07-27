@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reports - Admin - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section class="dashboard-page admin-panel" style="min-height:100vh">
+  <div class="dash-body" style="min-height:100vh">
+
+    <aside class="dash-sidebar" style="top:0;height:100vh">
+      <div class="dash-sidebar-header">
+        <h3><i class="fas fa-shield-alt"></i> Admin Panel</h3>
+        <p>Security Solutions Management</p>
+      </div>
+      <div class="dash-mobile-close">
+        <h4>Menu</h4>
+        <button aria-label="Close"><i class="fas fa-times"></i></button>
+      </div>
+      <ul>
+        <li><a href="admin-dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+        <li><a href="admin-inventory.html"><i class="fas fa-shield-halved"></i> Solutions Catalog</a></li>
+        <li><a href="admin-inquiries.html"><i class="fas fa-envelope"></i> Inquiries</a></li>
+        <li><a href="admin-users.html"><i class="fas fa-users"></i> Users</a></li>
+        <li class="active"><a href="admin-reports.html"><i class="fas fa-chart-bar"></i> Reports</a></li>
+        <li><a href="admin-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+      </ul>
+      <div class="dash-sidebar-divider"></div>
+      <ul>
+        <li class="dash-logout"><a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="dash-main">
+
+      <div class="dash-top-bar">
+          <button class="dash-mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+        <h2>Sales <span>Reports</span></h2>
+        <div class="dash-date"><i class="fas fa-calendar-alt"></i> Saturday, July 4, 2026</div>
+      </div>
+
+      <div class="dash-stats">
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-dollar-sign"></i></div>
+          <div>
+            <h3>$847K</h3>
+            <p>Revenue / Month</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-shopping-cart"></i></div>
+          <div>
+            <h3>34</h3>
+            <p>Security Systems Secured</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-percentage"></i></div>
+          <div>
+            <h3>18.4%</h3>
+            <p>Conversion Rate</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-trending-up"></i></div>
+          <div>
+            <h3>+12.5%</h3>
+            <p>vs Last Month</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-section">
+        <h3><i class="fas fa-calendar-alt"></i> Monthly Performance</h3>
+        <div class="dash-table-wrap">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Month</th>
+                <th>Security Systems Secured</th>
+                <th>Revenue</th>
+                <th>Inquiries</th>
+                <th>Conversion</th>
+                <th>Trend</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Month">July 2026</td>
+                <td data-label="Sold">12</td>
+                <td data-label="Revenue">$312,000</td>
+                <td data-label="Inquiries">48</td>
+                <td data-label="Conversion">25%</td>
+                <td data-label="Trend"><span style="color:#090"><i class="fas fa-arrow-up"></i> +8%</span></td>
+              </tr>
+              <tr>
+                <td data-label="Month">June 2026</td>
+                <td data-label="Sold">34</td>
+                <td data-label="Revenue">$847,000</td>
+                <td data-label="Inquiries">142</td>
+                <td data-label="Conversion">23.9%</td>
+                <td data-label="Trend"><span style="color:#090"><i class="fas fa-arrow-up"></i> +12.5%</span></td>
+              </tr>
+              <tr>
+                <td data-label="Month">May 2026</td>
+                <td data-label="Sold">29</td>
+                <td data-label="Revenue">$753,000</td>
+                <td data-label="Inquiries">128</td>
+                <td data-label="Conversion">22.7%</td>
+                <td data-label="Trend"><span style="color:#c00"><i class="fas fa-arrow-down"></i> -3.2%</span></td>
+              </tr>
+              <tr>
+                <td data-label="Month">April 2026</td>
+                <td data-label="Sold">31</td>
+                <td data-label="Revenue">$778,000</td>
+                <td data-label="Inquiries">135</td>
+                <td data-label="Conversion">23%</td>
+                <td data-label="Trend"><span style="color:#090"><i class="fas fa-arrow-up"></i> +6.8%</span></td>
+              </tr>
+              <tr>
+                <td data-label="Month">March 2026</td>
+                <td data-label="Sold">27</td>
+                <td data-label="Revenue">$728,500</td>
+                <td data-label="Inquiries">119</td>
+                <td data-label="Conversion">22.7%</td>
+                <td data-label="Trend"><span style="color:#090"><i class="fas fa-arrow-up"></i> +3.5%</span></td>
+              </tr>
+              <tr>
+                <td data-label="Month">February 2026</td>
+                <td data-label="Sold">24</td>
+                <td data-label="Revenue">$703,800</td>
+                <td data-label="Inquiries">112</td>
+                <td data-label="Conversion">21.4%</td>
+                <td data-label="Trend"><span style="color:#c00"><i class="fas fa-arrow-down"></i> -1.8%</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="dash-section">
+        <h3><i class="fas fa-star"></i> Top Securing Models</h3>
+        <div class="dash-stats dash-stats-three">
+          <div class="dash-stat-card dash-stat-card-center">
+            <div class="dash-stat-icon" style="margin:0 auto 12px"><i class="fas fa-crown"></i></div>
+            <h3 style="font-size:16px;margin-bottom:4px">AI Sentinel CCTV Pro Kit</h3>
+            <p style="font-size:13px;color:#888">12 units secured this quarter</p>
+          </div>
+          <div class="dash-stat-card dash-stat-card-center">
+            <div class="dash-stat-icon" style="margin:0 auto 12px"><i class="fas fa-medal"></i></div>
+            <h3 style="font-size:16px;margin-bottom:4px">Biometric Smart Lock Pro</h3>
+            <p style="font-size:13px;color:#888">9 units secured this quarter</p>
+          <div class="dash-stat-card dash-stat-card-center">
+            <div class="dash-stat-icon" style="margin:0 auto 12px"><i class="fas fa-medal"></i></div>
+            <h3 style="font-size:16px;margin-bottom:4px">2023 Axis RS7 Sportback</h3>
+            <p style="font-size:13px;color:#888">7 units secured this quarter</p>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

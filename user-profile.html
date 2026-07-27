@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section class="dashboard-page" style="min-height:100vh">
+  <div class="dash-body" style="min-height:100vh">
+
+    <aside class="dash-sidebar" style="top:0;height:100vh">
+      <div class="dash-sidebar-header">
+        <h3><i class="fas fa-columns"></i> Dashboard</h3>
+        <p>User Account</p>
+      </div>
+      <div class="dash-mobile-close">
+        <h4>Menu</h4>
+        <button aria-label="Close"><i class="fas fa-times"></i></button>
+      </div>
+      <ul>
+        <li><a href="user-dashboard.html"><i class="fas fa-home"></i> Overview</a></li>
+        <li class="active"><a href="user-profile.html"><i class="fas fa-user"></i> My Profile</a></li>
+        <li><a href="user-orders.html"><i class="fas fa-shopping-bag"></i> My Orders</a></li>
+        <li><a href="user-saved-vehicles.html"><i class="fas fa-heart"></i> Saved Security Systems</a></li>
+        <li><a href="user-test-drives.html"><i class="fas fa-calendar-check"></i> Security Consultations</a></li>
+        <li><a href="user-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+      </ul>
+      <div class="dash-sidebar-divider"></div>
+      <ul>
+        <li class="dash-logout"><a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="dash-main">
+
+      <div class="dash-top-bar">
+          <button class="dash-mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+        <h2>My <span>Profile</span></h2>
+        <div class="dash-date"><i class="fas fa-calendar-alt"></i> Saturday, July 4, 2026</div>
+      </div>
+
+      <div class="dash-form-card">
+        <h4><i class="fas fa-user-circle"></i> Personal Information</h4>
+        <div class="dash-avatar-upload">
+          <div class="dash-avatar-preview"><i class="fas fa-user-circle"></i></div>
+          <div>
+            <button class="btn-dash btn-dash-outline btn-dash-sm"><i class="fas fa-camera"></i> Change Photo</button>
+            <p style="font-size:12px;color:#999;margin-top:6px">JPG, PNG or GIF. Max 2MB.</p>
+          </div>
+        </div>
+        <div class="dash-form-row">
+          <div class="dash-form-group">
+            <label>First Name</label>
+            <input type="text" id="fname" value="Michael" placeholder="First name">
+          </div>
+          <div class="dash-form-group">
+            <label>Last Name</label>
+            <input type="text" id="lname" value="Torres" placeholder="Last name">
+          </div>
+        </div>
+        <div class="dash-form-row">
+          <div class="dash-form-group">
+            <label>Email Address</label>
+            <input type="email" id="email" value="michael.torres@email.com" placeholder="Email address">
+          </div>
+          <div class="dash-form-group">
+            <label>Phone Number</label>
+            <input type="tel" id="phone" value="+1 (310) 555-0198" placeholder="Phone number">
+          </div>
+        </div>
+        <div class="dash-form-group">
+          <label>Address</label>
+          <input type="text" id="address" value="1245 Sunset Blvd, Los Angeles, CA 90028" placeholder="Street address">
+        </div>
+        <div class="dash-form-row">
+          <div class="dash-form-group">
+            <label>City</label>
+            <input type="text" id="city" value="Los Angeles" placeholder="City">
+          </div>
+          <div class="dash-form-group">
+            <label>ZIP Code</label>
+            <input type="text" id="zip" value="90028" placeholder="ZIP code">
+          </div>
+        </div>
+        <div class="dash-form-actions">
+          <button class="btn-dash btn-dash-primary" onclick="saveProfile()"><i class="fas fa-save"></i> Save Changes</button>
+          <button class="btn-dash btn-dash-outline">Cancel</button>
+        </div>
+        <div id="profile-error" style="color:#c00;font-size:14px;margin-top:10px;text-align:center;display:none">Please enter all consultation details.</div>
+      </div>
+
+    </main>
+
+  </div>
+</section>
+
+<script>
+function saveProfile() {
+  var fields = ['fname','lname','email','phone','address','city','zip'];
+  var allFilled = fields.every(function(id) {
+    return document.getElementById(id).value.trim() !== '';
+  });
+  if (allFilled) {
+    window.location.href = '404.html';
+  } else {
+    document.getElementById('profile-error').style.display = 'block';
+  }
+}
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

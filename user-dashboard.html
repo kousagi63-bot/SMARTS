@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Dashboard - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section class="dashboard-page" style="min-height:100vh">
+  <div class="dash-body" style="min-height:100vh">
+
+    <aside class="dash-sidebar" style="top:0;height:100vh">
+      <div class="dash-sidebar-header">
+        <h3><i class="fas fa-columns"></i> Dashboard</h3>
+        <p>User Account</p>
+      </div>
+      <div class="dash-mobile-close">
+        <h4>Menu</h4>
+        <button aria-label="Close"><i class="fas fa-times"></i></button>
+      </div>
+      <ul>
+        <li class="active"><a href="user-dashboard.html"><i class="fas fa-home"></i> Overview</a></li>
+        <li><a href="user-profile.html"><i class="fas fa-user"></i> My Profile</a></li>
+        <li><a href="user-orders.html"><i class="fas fa-shopping-bag"></i> My Orders</a></li>
+        <li><a href="user-saved-vehicles.html"><i class="fas fa-heart"></i> Saved Security Systems</a></li>
+        <li><a href="user-test-drives.html"><i class="fas fa-calendar-check"></i> Security Consultations</a></li>
+        <li><a href="user-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+      </ul>
+      <div class="dash-sidebar-divider"></div>
+      <ul>
+        <li class="dash-logout"><a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="dash-main">
+
+      <div class="dash-top-bar">
+          <button class="dash-mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+        <h2>Welcome back, <span>Michael</span></h2>
+        <div class="dash-date"><i class="fas fa-calendar-alt"></i> Saturday, July 4, 2026</div>
+      </div>
+
+      <div class="dash-stats">
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-shopping-cart"></i></div>
+          <div>
+            <h3>3</h3>
+            <p>Total Purchases</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-truck"></i></div>
+          <div>
+            <h3>1</h3>
+            <p>Active Orders</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-heart"></i></div>
+          <div>
+            <h3>5</h3>
+            <p>Saved Security Systems</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-calendar-check"></i></div>
+          <div>
+            <h3>2</h3>
+            <p>Security Consultations</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-welcome reveal">
+        <div class="dash-avatar"><i class="fas fa-user-circle"></i></div>
+        <div>
+          <h2>Welcome back, Michael Torres</h2>
+          <p>Manage your purchases, track orders, and explore saved security systems.</p>
+        </div>
+      </div>
+
+      <div class="dash-section reveal">
+        <h3><i class="fas fa-shield-halved"></i> My Security Systems</h3>
+        <div class="dash-vehicles">
+          <div class="dash-card">
+            <div class="dash-card-img">
+              <img src="image/pic1.webp" alt="Honeywell 328i">
+            </div>
+            <div class="dash-card-body">
+              <h4>Home Shield Starter Pack</h4>
+              <p>Purchased Mar 2025</p>
+            </div>
+          </div>
+          <div class="dash-card">
+            <div class="dash-card-img">
+              <img src="image/pic2.webp" alt="Nissan GT-R">
+            </div>
+            <div class="dash-card-body">
+              <h4>Premium Perimeter Defense Kit</h4>
+              <p>Purchased Jan 2026</p>
+            </div>
+          </div>
+          <div class="dash-card">
+            <div class="dash-card-img">
+              <img src="image/pic3.webp" alt="Hikvision Boxster">
+            </div>
+            <div class="dash-card-body">
+              <h4>2009 Hikvision Boxster Base</h4>
+              <p>Purchased Nov 2024</p>
+            </div>
+          </div>
+          <div class="dash-card">
+            <div class="dash-card-img">
+              <img src="image/pic4.webp" alt="Hikvision 718 Cayman">
+            </div>
+            <div class="dash-card-body">
+              <h4>2021 Hikvision 718 Cayman GTS 4.0</h4>
+              <p>Purchased Jun 2026</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-section reveal">
+        <h3><i class="fas fa-clock"></i> Recent Activity</h3>
+        <ul class="dash-activity">
+          <li>
+            <div class="activity-icon"><i class="fas fa-check-circle"></i></div>
+            <div class="activity-info">
+              <p><strong>Purchase Completed</strong> — Premium Perimeter Defense Kit</p>
+              <span class="activity-date">January 15, 2026</span>
+            </div>
+          </li>
+          <li>
+            <div class="activity-icon"><i class="fas fa-calendar-alt"></i></div>
+            <div class="activity-info">
+              <p><strong>Security Consultation Scheduled</strong> — 2023 Hikvision 911 Carrera</p>
+              <span class="activity-date">January 10, 2026</span>
+            </div>
+          </li>
+          <li>
+            <div class="activity-icon"><i class="fas fa-heart"></i></div>
+            <div class="activity-info">
+              <p><strong>Security System Saved</strong> — Business Access Control Hub</p>
+              <span class="activity-date">December 28, 2025</span>
+            </div>
+          </li>
+          <li>
+            <div class="activity-icon"><i class="fas fa-wrench"></i></div>
+            <div class="activity-info">
+              <p><strong>Service Completed</strong> — Oil change & tire rotation</p>
+              <span class="activity-date">December 15, 2025</span>
+            </div>
+          </li>
+          <li>
+            <div class="activity-icon"><i class="fas fa-file-invoice"></i></div>
+            <div class="activity-info">
+              <p><strong>Payment Processed</strong> — Monthly installment</p>
+              <span class="activity-date">December 1, 2025</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+    </main>
+
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

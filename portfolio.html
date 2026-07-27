@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="header"></div>
+<script src="js/components.js"></script>
+<script>renderHeader('portfolio');</script>
+
+<main>
+
+<section class="page-hero">
+  <div class="video-bg">
+    <video autoplay muted loop playsinline>
+      <source src="port.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="slide-overlay"></div>
+  <div class="container">
+    <h1>Our <span>Portfolio</span></h1>
+    <p>Explore our showcase of premium security system installations, custom builds, and integrated protection projects across residential and commercial properties.</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+     
+      <span>Portfolio</span>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio-page">
+  <div class="container">
+    <div class="portfolio-filters reveal">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="sales">Residential</button>
+      <button data-filter="restorations">Commercial</button>
+      <button data-filter="custom">Custom Builds</button>
+      <button data-filter="detailing">Consulting</button>
+    </div>
+    <div class="portfolio-grid">
+      <div class="portfolio-item reveal" data-category="sales">
+        <img src="image/pic1.webp" alt="Beverly Hills Smart Home">
+        <div class="portfolio-overlay">
+          <h3>Beverly Hills Smart Home</h3>
+          <p>Residential</p>
+        </div>
+      </div>
+      <div class="portfolio-item reveal reveal-delay-1" data-category="restorations">
+        <img src="image/pic2.webp" alt="Downtown Office Complex">
+        <div class="portfolio-overlay">
+          <h3>Downtown Office Complex</h3>
+          <p>Commercial</p>
+        </div>
+      </div>
+      <div class="portfolio-item reveal reveal-delay-2" data-category="custom">
+        <img src="image/pic3.webp" alt="Warehouse Perimeter Shield">
+        <div class="portfolio-overlay">
+          <h3>Warehouse Perimeter Shield</h3>
+          <p>Custom Build</p>
+        </div>
+      </div>
+      <div class="portfolio-item reveal" data-category="detailing">
+        <img src="image/pic4.webp" alt="Retail Chain Security Audit">
+        <div class="portfolio-overlay">
+          <h3>Retail Chain Security Audit</h3>
+          <p>Consulting</p>
+        </div>
+      </div>
+      <div class="portfolio-item reveal reveal-delay-1" data-category="sales">
+        <img src="image/pic5.webp" alt="Malibu Beachfront Estate">
+        <div class="portfolio-overlay">
+          <h3>Malibu Beachfront Estate</h3>
+          <p>Residential</p>
+        </div>
+      </div>
+      <div class="portfolio-item reveal reveal-delay-2" data-category="restorations">
+        <img src="image/pic6.webp" alt="Medical Facility Access Control">
+        <div class="portfolio-overlay">
+          <h3>Medical Facility Access Control</h3>
+          <p>Commercial</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter-section">
+  <div class="container">
+    <h2 class="reveal">Stay <span>Inspired</span></h2>
+    <p class="reveal reveal-delay-1">Subscribe to our newsletter for the latest portfolio updates, project highlights, and smart security inspiration.</p>
+    <form class="newsletter-form reveal reveal-delay-2">
+      <input type="email" placeholder="Enter your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<div id="footer"></div>
+<script>renderFooter();</script>
+<script src="js/script.js"></script>
+</body>
+</html>

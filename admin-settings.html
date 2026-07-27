@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings - Admin - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section class="dashboard-page admin-panel" style="min-height:100vh">
+  <div class="dash-body" style="min-height:100vh">
+
+    <aside class="dash-sidebar" style="top:0;height:100vh">
+      <div class="dash-sidebar-header">
+        <h3><i class="fas fa-shield-alt"></i> Admin Panel</h3>
+        <p>Security Solutions Management</p>
+      </div>
+      <div class="dash-mobile-close">
+        <h4>Menu</h4>
+        <button aria-label="Close"><i class="fas fa-times"></i></button>
+      </div>
+      <ul>
+        <li><a href="admin-dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+        <li><a href="admin-inventory.html"><i class="fas fa-shield-halved"></i> Solutions Catalog</a></li>
+        <li><a href="admin-inquiries.html"><i class="fas fa-envelope"></i> Inquiries</a></li>
+        <li><a href="admin-users.html"><i class="fas fa-users"></i> Users</a></li>
+        <li><a href="admin-reports.html"><i class="fas fa-chart-bar"></i> Reports</a></li>
+        <li class="active"><a href="admin-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+      </ul>
+      <div class="dash-sidebar-divider"></div>
+      <ul>
+        <li class="dash-logout"><a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="dash-main">
+
+      <div class="dash-top-bar">
+          <button class="dash-mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+        <h2>System <span>Settings</span></h2>
+        <div class="dash-date"><i class="fas fa-calendar-alt"></i> Saturday, July 4, 2026</div>
+      </div>
+
+      <div class="dash-form-card">
+        <h4><i class="fas fa-store"></i> Security Solutions Information</h4>
+        <div class="dash-form-row">
+          <div class="dash-form-group">
+            <label>Security Solutions Name</label>
+            <input type="text" id="dealershipName" value="SMARTS Security Security Solutions">
+          </div>
+          <div class="dash-form-group">
+            <label>Phone Number</label>
+            <input type="tel" id="adminPhone" value="1-800-567-0123">
+          </div>
+        </div>
+        <div class="dash-form-group">
+          <label>Address</label>
+          <input type="text" id="adminAddress" value="107 Sunset Blvd., Beverly Hills, CA 90210">
+        </div>
+        <div class="dash-form-row">
+          <div class="dash-form-group">
+            <label>Email Address</label>
+            <input type="email" id="adminEmail" value="info@smart security.com">
+          </div>
+          <div class="dash-form-group">
+            <label>Business Hours</label>
+            <input type="text" id="adminHours" value="Mon-Fri 8am-6pm, Sat 9am-5pm">
+          </div>
+        </div>
+        <div class="dash-form-actions">
+          <button class="btn-dash btn-dash-primary" onclick="saveSettings()"><i class="fas fa-save"></i> Save Settings</button>
+        </div>
+        <div id="settings-error" style="color:#c00;font-size:14px;margin-top:10px;text-align:center;display:none">Please enter all consultation details.</div>
+      </div>
+
+      <div class="dash-form-card">
+        <h4><i class="fas fa-envelope"></i> Email Templates</h4>
+        <div class="dash-toggle-group">
+          <div class="dash-toggle-info">
+            <h5>Order Confirmation</h5>
+            <p>Send email confirmation when a purchase is completed</p>
+          </div>
+          <label class="dash-toggle">
+            <input type="checkbox" checked>
+            <span class="dash-toggle-slider"></span>
+          </label>
+        </div>
+        <div class="dash-toggle-group">
+          <div class="dash-toggle-info">
+            <h5>Security Consultation Reminder</h5>
+            <p>Send reminder 24 hours before scheduled security consultation</p>
+          </div>
+          <label class="dash-toggle">
+            <input type="checkbox" checked>
+            <span class="dash-toggle-slider"></span>
+          </label>
+        </div>
+        <div class="dash-toggle-group">
+          <div class="dash-toggle-info">
+            <h5>Inquiry Auto-Reply</h5>
+            <p>Send automated reply when a new inquiry is received</p>
+          </div>
+          <label class="dash-toggle">
+            <input type="checkbox" checked>
+            <span class="dash-toggle-slider"></span>
+          </label>
+        </div>
+        <div class="dash-toggle-group">
+          <div class="dash-toggle-info">
+            <h5>Weekly Newsletter</h5>
+            <p>Send weekly newsletter to subscribed customers</p>
+          </div>
+          <label class="dash-toggle">
+            <input type="checkbox">
+            <span class="dash-toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="dash-form-card">
+        <h4><i class="fas fa-shield-alt"></i> Security</h4>
+        <div class="dash-form-group">
+          <label>Current Admin Password</label>
+          <input type="password" id="adminCurPass" placeholder="Enter current password">
+        </div>
+        <div class="dash-form-row">
+          <div class="dash-form-group">
+            <label>New Password</label>
+            <input type="password" id="adminNewPass" placeholder="Enter new password">
+          </div>
+          <div class="dash-form-group">
+            <label>Confirm New Password</label>
+            <input type="password" id="adminConfPass" placeholder="Confirm new password">
+          </div>
+        </div>
+        <div class="dash-form-actions">
+          <button class="btn-dash btn-dash-primary" onclick="adminUpdatePassword()"><i class="fas fa-key"></i> Update Password</button>
+        </div>
+        <div id="admin-pass-error" style="color:#c00;font-size:14px;margin-top:10px;text-align:center;display:none">Please enter all consultation details.</div>
+      </div>
+
+    </main>
+
+  </div>
+</section>
+
+<script>
+function saveSettings() {
+  var fields = ['dealershipName','adminPhone','adminAddress','adminEmail','adminHours'];
+  if (fields.every(function(id) { return document.getElementById(id).value.trim() !== ''; })) {
+    window.location.href = '404.html';
+  } else {
+    document.getElementById('settings-error').style.display = 'block';
+  }
+}
+function adminUpdatePassword() {
+  var fields = ['adminCurPass','adminNewPass','adminConfPass'];
+  if (fields.every(function(id) { return document.getElementById(id).value.trim() !== ''; })) {
+    window.location.href = '404.html';
+  } else {
+    document.getElementById('admin-pass-error').style.display = 'block';
+  }
+}
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

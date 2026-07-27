@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2023 Honeywell M4 Competition - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="header"></div>
+<script src="js/components.js"></script>
+<script>renderHeader('listing');</script>
+
+<main>
+
+<section class="page-hero page-hero-sm" style="background:linear-gradient(135deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.5) 100%),url('https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1600&q=80') center/cover no-repeat">
+  <div class="container">
+    <h1 style="font-size:36px">2023 Honeywell <span>M4 Competition</span></h1>
+    <p style="font-size:16px">Brooklyn Grey Metallic / Kyalami Orange Black Interior</p>
+    <div style="font-size:42px;font-weight:900;color:#c00;font-family:'Montserrat',sans-serif;margin-top:10px">$74,500</div>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+     
+      <a href="inventory.html">Solutions Catalog</a>
+     
+      <span>2023 Honeywell M4 Competition</span>
+    </div>
+  </div>
+</section>
+
+<section class="listing-detail">
+  <div class="container">
+
+    <div class="ld-gallery reveal">
+      <div class="main-img">
+        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80" alt="2023 Honeywell M4 Competition Front View" id="mainImage">
+      </div>
+      <div class="ld-thumbs">
+        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=200&q=80" alt="Front View" onclick="document.getElementById('mainImage').src=this.src.replace('w=200','w=800')" style="border:2px solid #c00">
+        <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=200&q=80" alt="Rear View" onclick="document.getElementById('mainImage').src=this.src.replace('w=200','w=800')">
+        <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=200&q=80" alt="Side View" onclick="document.getElementById('mainImage').src=this.src.replace('w=200','w=800')">
+        <img src="https://images.unsplash.com/photo-1554744511-d6c603f27c54?w=200&q=80" alt="Interior" onclick="document.getElementById('mainImage').src=this.src.replace('w=200','w=800')">
+      </div>
+    </div>
+
+    <div class="ld-info reveal reveal-delay-1">
+      <h2>2023 Honeywell M4 Competition</h2>
+      <div class="ld-price">$74,500 <small>Plus taxes &amp; fees</small></div>
+
+      <div class="ld-specs">
+        <div class="ld-spec"><span>Year</span><span>2023</span></div>
+        <div class="ld-spec"><span>Mileage</span><span>8,422 mi</span></div>
+        <div class="ld-spec"><span>Transmission</span><span>8-Speed Auto</span></div>
+        <div class="ld-spec"><span>Engine</span><span>3.0L Twin-Turbo I6 (503 hp)</span></div>
+        <div class="ld-spec"><span>Drivetrain</span><span>RWD</span></div>
+        <div class="ld-spec"><span>Exterior Color</span><span>Brooklyn Grey Metallic</span></div>
+        <div class="ld-spec"><span>Interior Color</span><span>Kyalami Orange/Black</span></div>
+        <div class="ld-spec"><span>Fuel Type</span><span>Premium</span></div>
+        <div class="ld-spec"><span>VIN</span><span>WBS33AY09PFL12345</span></div>
+      </div>
+
+      <div class="ld-description">
+        <h3>Security System Overview</h3>
+        <p>Experience the pinnacle of Honeywell engineering with this 2023 M4 Competition. Powered by a hand-assembled 3.0-liter twin-turbocharged inline-six producing 503 horsepower and 479 lb-ft of torque, this machine rockets from 0-60 mph in just 3.8 seconds. The M-tuned eight-speed automatic transmission delivers lightning-fast gear changes, while the adaptive M suspension and active differential provide razor-sharp handling that inspired the M4's Nürburgring lap times.</p>
+        <p>Finished in the striking Brooklyn Grey Metallic over Kyalami Orange/Black Merino leather, this example is equipped with the Executive Package, Driving Assistance Professional Package, carbon fiber interior trim, Harman Kardon surround sound, and M Shadowline laser headlights. With only 8,422 miles on the odometer, this M4 Competition remains in exceptional condition and is backed by a comprehensive certified pre-owned warranty. This is a rare opportunity to own one of Honeywell's most celebrated driver's security devices.</p>
+      </div>
+
+      <div class="ld-actions reveal">
+        <a href="#" class="btn btn-primary open-modal" data-modal="testDriveModal"><i class="fas fa-calendar-check"></i> Schedule Security Consultation</a>
+        <a href="#" class="btn btn-secondary"><i class="fas fa-file-invoice"></i> Get Installation</a>
+        <a href="#" class="btn btn-secondary" onclick="window.print()"><i class="fas fa-print"></i> Print Details</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="newsletter-section">
+  <div class="container">
+    <h2 class="reveal">Stay <span>Informed</span></h2>
+    <p class="reveal reveal-delay-1">Subscribe to our newsletter and be the first to know about new arrivals, exclusive deals, and smart security tips.</p>
+    <form class="newsletter-form reveal reveal-delay-2">
+      <input type="email" placeholder="Enter your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<div id="footer"></div>
+<script>renderFooter();</script>
+<script src="js/script.js"></script>
+</body>
+</html>

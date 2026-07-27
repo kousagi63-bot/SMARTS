@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solutions Catalog - Admin - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section class="dashboard-page admin-panel" style="min-height:100vh">
+  <div class="dash-body" style="min-height:100vh">
+
+    <aside class="dash-sidebar" style="top:0;height:100vh">
+      <div class="dash-sidebar-header">
+        <h3><i class="fas fa-shield-alt"></i> Admin Panel</h3>
+        <p>Security Solutions Management</p>
+      </div>
+      <div class="dash-mobile-close">
+        <h4>Menu</h4>
+        <button aria-label="Close"><i class="fas fa-times"></i></button>
+      </div>
+      <ul>
+        <li><a href="admin-dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+        <li class="active"><a href="admin-inventory.html"><i class="fas fa-shield-halved"></i> Solutions Catalog</a></li>
+        <li><a href="admin-inquiries.html"><i class="fas fa-envelope"></i> Inquiries</a></li>
+        <li><a href="admin-users.html"><i class="fas fa-users"></i> Users</a></li>
+        <li><a href="admin-reports.html"><i class="fas fa-chart-bar"></i> Reports</a></li>
+        <li><a href="admin-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+      </ul>
+      <div class="dash-sidebar-divider"></div>
+      <ul>
+        <li class="dash-logout"><a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="dash-main">
+
+      <div class="dash-top-bar">
+          <button class="dash-mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+        <h2>Security System <span>Solutions Catalog</span></h2>
+        <div style="display:flex;gap:10px">
+          <button class="btn-dash btn-dash-primary btn-dash-sm" onclick="window.location.href='404.html'"><i class="fas fa-plus"></i> Add Security System</button>
+        </div>
+      </div>
+
+      <div class="dash-stats">
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-video"></i></div>
+          <div>
+            <h3>247</h3>
+            <p>Total Security Systems</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-check-circle"></i></div>
+          <div>
+            <h3>189</h3>
+            <p>In Stock</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-tag"></i></div>
+          <div>
+            <h3>58</h3>
+            <p>On Sale</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-ban"></i></div>
+          <div>
+            <h3>12</h3>
+            <p>Secured This Month</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-subnav">
+        <a href="404.html" class="active">All Security Systems</a>
+        <a href="404.html">In Stock</a>
+        <a href="404.html">On Sale</a>
+        <a href="404.html">Secured</a>
+        <a href="404.html">Drafts</a>
+      </div>
+
+      <div class="dash-table-wrap">
+        <table class="dash-table">
+          <thead>
+            <tr>
+              <th>Security System</th>
+              <th>Year</th>
+              <th>Price</th>
+              <th>Mileage</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Vehicle">AI Sentinel CCTV Pro Kit</td>
+              <td data-label="Year">2023</td>
+              <td data-label="Price">$82,500</td>
+              <td data-label="Mileage">3,200 mi</td>
+              <td data-label="Status"><span class="dash-badge approved">In Stock</span></td>
+              <td data-label="Actions"><a href="404.html" style="color:#c00;margin-right:10px"><i class="fas fa-edit"></i></a><a href="404.html" style="color:#c00"><i class="fas fa-trash"></i></a></td>
+            </tr>
+            <tr>
+              <td data-label="Vehicle">Premium Perimeter Defense Kit</td>
+              <td data-label="Year">2014</td>
+              <td data-label="Price">$99,590</td>
+              <td data-label="Mileage">12,500 mi</td>
+              <td data-label="Status"><span class="dash-badge approved">In Stock</span></td>
+              <td data-label="Actions"><a href="404.html" style="color:#c00;margin-right:10px"><i class="fas fa-edit"></i></a><a href="404.html" style="color:#c00"><i class="fas fa-trash"></i></a></td>
+            </tr>
+            <tr>
+              <td data-label="Vehicle">AI Sentinel CCTV Pro Kit</td>
+              <td data-label="Year">2015</td>
+              <td data-label="Price">$115,700</td>
+              <td data-label="Mileage">8,900 mi</td>
+              <td data-label="Status"><span class="dash-badge sold">Secured</span></td>
+              <td data-label="Actions"><a href="404.html" style="color:#c00;margin-right:10px"><i class="fas fa-edit"></i></a><a href="404.html" style="color:#c00"><i class="fas fa-trash"></i></a></td>
+            </tr>
+            <tr>
+              <td data-label="Vehicle">Biometric Smart Lock Pro</td>
+              <td data-label="Year">2022</td>
+              <td data-label="Price">$138,400</td>
+              <td data-label="Mileage">5,100 mi</td>
+              <td data-label="Status"><span class="dash-badge approved">In Stock</span></td>
+              <td data-label="Actions"><a href="404.html" style="color:#c00;margin-right:10px"><i class="fas fa-edit"></i></a><a href="404.html" style="color:#c00"><i class="fas fa-trash"></i></a></td>
+            </tr>
+            <tr>
+              <td data-label="Vehicle">2021 Hikvision 718 Cayman GTS 4.0</td>
+              <td data-label="Year">2021</td>
+              <td data-label="Price">$89,200</td>
+              <td data-label="Mileage">14,700 mi</td>
+              <td data-label="Status"><span class="dash-badge pending">On Sale</span></td>
+              <td data-label="Actions"><a href="404.html" style="color:#c00;margin-right:10px"><i class="fas fa-edit"></i></a><a href="404.html" style="color:#c00"><i class="fas fa-trash"></i></a></td>
+            </tr>
+            <tr>
+              <td data-label="Vehicle">Business Access Control Hub</td>
+              <td data-label="Year">2023</td>
+              <td data-label="Price">$114,800</td>
+              <td data-label="Mileage">1,800 mi</td>
+              <td data-label="Status"><span class="dash-badge approved">In Stock</span></td>
+              <td data-label="Actions"><a href="404.html" style="color:#c00;margin-right:10px"><i class="fas fa-edit"></i></a><a href="404.html" style="color:#c00"><i class="fas fa-trash"></i></a></td>
+            </tr>
+            <tr>
+              <td data-label="Vehicle">2023 Axis RS7 Sportback</td>
+              <td data-label="Year">2023</td>
+              <td data-label="Price">$126,400</td>
+              <td data-label="Mileage">2,300 mi</td>
+              <td data-label="Status"><span class="dash-badge approved">In Stock</span></td>
+              <td data-label="Actions"><a href="404.html" style="color:#c00;margin-right:10px"><i class="fas fa-edit"></i></a><a href="404.html" style="color:#c00"><i class="fas fa-trash"></i></a></td>
+            </tr>
+            <tr>
+              <td data-label="Vehicle">2021 Ring RX 350 F Sport</td>
+              <td data-label="Year">2021</td>
+              <td data-label="Price">$47,200</td>
+              <td data-label="Mileage">22,100 mi</td>
+              <td data-label="Status"><span class="dash-badge pending">On Sale</span></td>
+              <td data-label="Actions"><a href="404.html" style="color:#c00;margin-right:10px"><i class="fas fa-edit"></i></a><a href="404.html" style="color:#c00"><i class="fas fa-trash"></i></a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </main>
+
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

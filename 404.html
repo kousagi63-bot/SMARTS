@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 Page Not Found - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="header"></div>
+<script src="js/components.js"></script>
+<script>renderHeader('error');</script>
+
+<main>
+
+<section class="page-hero" style="background:linear-gradient(135deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.5) 100%),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1600&q=80') center/cover no-repeat">
+  <div class="container">
+    <h1>Error <span>404</span></h1>
+    <p>The page you're looking for could not be found.</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+     
+      <span>404 Error</span>
+    </div>
+  </div>
+</section>
+
+<section class="page-404">
+  <div class="floating-icons">
+    <i class="fas fa-shield-halved"></i>
+    <i class="fas fa-wrench"></i>
+    <i class="fas fa-shield-halved-crash"></i>
+    <i class="fas fa-network-wired"></i>
+    <i class="fas fa-tools"></i>
+    <i class="fas fa-exclamation-triangle"></i>
+  </div>
+  <div class="container">
+    <h1>404 <span class="icon-wrap"><i class="fas fa-shield-halved-crash"></i></span></h1>
+    <h2>Page Not Found</h2>
+    <p>Oops! It seems the page you were looking for doesn't exist, has been moved, or is temporarily unavailable. The link may be broken or the page may have been removed. Let us help you get back on track.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <a href="index.html" class="btn btn-primary"><i class="fas fa-home"></i> Back to Home</a>
+      <a href="javascript:history.back()" class="btn btn-secondary"><i class="fas fa-arrow-left"></i> Go Back</a>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter-section">
+  <div class="container">
+    <h2 class="reveal">Stay <span>Informed</span></h2>
+    <p class="reveal reveal-delay-1">Subscribe to our newsletter and be the first to know about new arrivals, exclusive deals, and smart security tips.</p>
+    <form class="newsletter-form reveal reveal-delay-2">
+      <input type="email" placeholder="Enter your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<style>
+  .doodle-wrap{position:relative;overflow:hidden}
+  .doodle{position:absolute;opacity:.12;pointer-events:none}
+  .doodle svg{width:100%;height:100%}
+  .doodle-1{top:8%;left:5%;width:90px;animation:floatA 6s ease-in-out infinite}
+  .doodle-2{top:15%;right:8%;width:70px;animation:floatB 7s ease-in-out infinite}
+  .doodle-3{bottom:20%;left:10%;width:80px;animation:floatB 5s ease-in-out infinite .5s}
+  .doodle-4{bottom:12%;right:6%;width:60px;animation:floatA 8s ease-in-out infinite 1s}
+  .doodle-5{top:40%;left:2%;width:50px;animation:floatA 9s ease-in-out infinite .3s}
+  .doodle-6{top:50%;right:3%;width:55px;animation:floatB 6.5s ease-in-out infinite .8s}
+  .doodle-7{top:5%;left:45%;width:40px;animation:floatA 7.5s ease-in-out infinite 1.2s}
+  .doodle-8{bottom:5%;left:40%;width:45px;animation:floatB 8.5s ease-in-out infinite .6s}
+  .doodle-9{top:70%;left:20%;width:35px;animation:floatA 6s ease-in-out infinite 2s}
+  .doodle-10{top:25%;left:30%;width:30px;animation:floatB 7s ease-in-out infinite 1.5s}
+  @keyframes floatA{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-18px) rotate(8deg)}}
+  @keyframes floatB{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(14px) rotate(-6deg)}}
+  .page-404{position:relative}
+</style>
+
+<div class="doodle-wrap">
+  <div class="doodle doodle-1"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 80 Q50 20 80 80"/><circle cx="50" cy="30" r="8"/><line x1="50" y1="38" x2="50" y2="55"/></svg></div>
+  <div class="doodle doodle-2"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><rect x="15" y="15" width="70" height="70" rx="12"/><line x1="35" y1="40" x2="65" y2="40"/><line x1="35" y1="55" x2="55" y2="55"/><path d="M70 10 L90 10 L90 30" stroke-dasharray="4 4"/></svg></div>
+  <div class="doodle doodle-3"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="50" cy="50" r="35"/><line x1="50" y1="20" x2="50" y2="10"/><line x1="50" y1="90" x2="50" y2="80"/><line x1="20" y1="50" x2="10" y2="50"/><line x1="90" y1="50" x2="80" y2="50"/><text x="50" y="58" text-anchor="middle" font-size="28" fill="currentColor" stroke="none">?</text></svg></div>
+  <div class="doodle doodle-4"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M30 70 L50 30 L70 70"/><line x1="40" y1="55" x2="60" y2="55"/><circle cx="50" cy="22" r="5"/><path d="M15 85 Q50 75 85 85" stroke-dasharray="5 5"/></svg></div>
+  <div class="doodle doodle-5"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M25 50 Q25 25 50 25 Q75 25 75 50 Q75 75 50 85 Q25 75 25 50Z"/><line x1="50" y1="10" x2="50" y2="25"/><line x1="75" y1="18" x2="68" y2="28"/><line x1="25" y1="18" x2="32" y2="28"/></svg></div>
+  <div class="doodle doodle-6"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 50 Q35 20 50 50 Q65 80 80 50"/><circle cx="20" cy="50" r="4" fill="currentColor"/><circle cx="80" cy="50" r="4" fill="currentColor"/><path d="M45 45 L55 55 M55 45 L45 55" stroke-width="4"/></svg></div>
+  <div class="doodle doodle-7"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M30 80 C30 40 70 40 70 80"/><line x1="30" y1="80" x2="70" y2="80"/><circle cx="42" cy="60" r="4" fill="currentColor"/><circle cx="58" cy="60" r="4" fill="currentColor"/><path d="M44 72 Q50 78 56 72"/></svg></div>
+  <div class="doodle doodle-8"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M50 20 L50 50"/><path d="M50 50 L75 75"/><circle cx="50" cy="20" r="6" fill="currentColor"/><circle cx="50" cy="50" r="6" fill="currentColor"/><circle cx="75" cy="75" r="6" fill="currentColor"/><path d="M15 85 L35 85 M25 75 L25 95" stroke-width="2.5"/></svg></div>
+  <div class="doodle doodle-9"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><polygon points="50,10 61,40 95,40 68,60 79,90 50,70 21,90 32,60 5,40 39,40"/></svg></div>
+  <div class="doodle doodle-10"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><ellipse cx="50" cy="50" rx="30" ry="15"/><ellipse cx="50" cy="50" rx="15" ry="30"/><circle cx="50" cy="50" r="5" fill="currentColor"/></svg></div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

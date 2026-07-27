@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security Consultations - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section class="dashboard-page" style="min-height:100vh">
+  <div class="dash-body" style="min-height:100vh">
+
+    <aside class="dash-sidebar" style="top:0;height:100vh">
+      <div class="dash-sidebar-header">
+        <h3><i class="fas fa-columns"></i> Dashboard</h3>
+        <p>User Account</p>
+      </div>
+      <div class="dash-mobile-close">
+        <h4>Menu</h4>
+        <button aria-label="Close"><i class="fas fa-times"></i></button>
+      </div>
+      <ul>
+        <li><a href="user-dashboard.html"><i class="fas fa-home"></i> Overview</a></li>
+        <li><a href="user-profile.html"><i class="fas fa-user"></i> My Profile</a></li>
+        <li><a href="user-orders.html"><i class="fas fa-shopping-bag"></i> My Orders</a></li>
+        <li><a href="user-saved-vehicles.html"><i class="fas fa-heart"></i> Saved Security Systems</a></li>
+        <li class="active"><a href="user-test-drives.html"><i class="fas fa-calendar-check"></i> Security Consultations</a></li>
+        <li><a href="user-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+      </ul>
+      <div class="dash-sidebar-divider"></div>
+      <ul>
+        <li class="dash-logout"><a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="dash-main">
+
+      <div class="dash-top-bar">
+          <button class="dash-mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+        <h2>Security <span>Consultations</span></h2>
+        <div class="dash-date"><i class="fas fa-calendar-alt"></i> Saturday, July 4, 2026</div>
+      </div>
+
+      <div class="dash-form-card">
+        <h4><i class="fas fa-plus-circle"></i> Schedule a Security Audit</h4>
+        <div class="dash-form-row">
+          <div class="dash-form-group">
+            <label>Security System</label>
+            <select id="vehicle">
+              <option value="">Select a security system...</option>
+              <option>AI Sentinel CCTV Pro Kit</option>
+              <option>Biometric Smart Lock Pro</option>
+              <option>Business Access Control Hub</option>
+            </select>
+          </div>
+          <div class="dash-form-group">
+            <label>Date</label>
+            <input type="date" id="date">
+          </div>
+        </div>
+        <div class="dash-form-row">
+          <div class="dash-form-group">
+            <label>Preferred Time</label>
+            <select id="time">
+              <option value="">Select a time...</option>
+              <option>9:00 AM - 10:00 AM</option>
+              <option>10:00 AM - 11:00 AM</option>
+              <option>11:00 AM - 12:00 PM</option>
+              <option>1:00 PM - 2:00 PM</option>
+              <option>2:00 PM - 3:00 PM</option>
+              <option>3:00 PM - 4:00 PM</option>
+            </select>
+          </div>
+          <div class="dash-form-group">
+            <label>Contact Number</label>
+            <input type="tel" id="contact" placeholder="Your phone number">
+          </div>
+        </div>
+        <div class="dash-form-actions">
+          <button class="btn-dash btn-dash-primary" onclick="scheduleConsultation()"><i class="fas fa-calendar-check"></i> Book Consultation</button>
+        </div>
+        <div id="consultation-error" style="color:#c00;font-size:14px;margin-top:10px;text-align:center;display:none">Please enter all consultation details.</div>
+      </div>
+
+      <div class="dash-section">
+        <h3><i class="fas fa-history"></i> Upcoming & Past Consultations</h3>
+
+        <div class="dash-drive">
+          <div class="dash-drive-icon"><i class="fas fa-calendar-alt"></i></div>
+          <div class="dash-drive-info">
+            <h4>2023 Hikvision 911 Carrera S</h4>
+            <p>
+              <span><i class="fas fa-calendar"></i> Jul 12, 2026</span>
+              <span><i class="fas fa-clock"></i> 10:00 AM - 11:00 AM</span>
+            </p>
+          </div>
+          <span class="dash-drive-status confirmed">Confirmed</span>
+        </div>
+
+        <div class="dash-drive">
+          <div class="dash-drive-icon"><i class="fas fa-calendar-alt"></i></div>
+          <div class="dash-drive-info">
+            <h4>Business Access Control Hub</h4>
+            <p>
+              <span><i class="fas fa-calendar"></i> Jul 18, 2026</span>
+              <span><i class="fas fa-clock"></i> 2:00 PM - 3:00 PM</span>
+            </p>
+          </div>
+          <span class="dash-drive-status pending">Pending</span>
+        </div>
+
+        <div class="dash-drive">
+          <div class="dash-drive-icon"><i class="fas fa-check-circle"></i></div>
+          <div class="dash-drive-info">
+            <h4>AI Sentinel CCTV Pro Kit</h4>
+            <p>
+              <span><i class="fas fa-calendar"></i> Jun 28, 2026</span>
+              <span><i class="fas fa-clock"></i> 11:00 AM - 12:00 PM</span>
+            </p>
+          </div>
+          <span class="dash-drive-status completed">Completed</span>
+        </div>
+
+      </div>
+
+    </main>
+
+  </div>
+</section>
+
+<script>
+function scheduleConsultation() {
+  var fields = ['vehicle','date','time','contact'];
+  var allFilled = fields.every(function(id) {
+    return document.getElementById(id).value.trim() !== '';
+  });
+  if (allFilled) {
+    window.location.href = '404.html';
+  } else {
+    document.getElementById('consultation-error').style.display = 'block';
+  }
+}
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

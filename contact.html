@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="header"></div>
+<script src="js/components.js"></script>
+<script>renderHeader('contact');</script>
+
+<main>
+
+<section class="page-hero" style="background:linear-gradient(135deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.5) 100%),url('image/pic2.webp') center/cover no-repeat">
+  <div class="container">
+    <h1>Contact <span>Us</span></h1>
+    <p>Get in touch with our security experts to design your custom layout and system plan.</p>
+    <div class="breadcrumb"><a href="index.html">Home</a> Contact</div>
+  </div>
+</section>
+
+<section class="contact-section" style="padding:80px 0;background:#fff">
+  <div class="container" style="display:grid;grid-template-columns:1fr 1fr;gap:50px">
+    <div class="reveal-left">
+      <h2 style="font-size:32px;font-weight:800;margin-bottom:20px;color:#222">Request a Free <span>Security Audit</span></h2>
+      <p style="color:#666;margin-bottom:30px">Our security engineering team is ready to design a robust protection plan for your property. Fill out the form or reach out via phone, and we will get back to you within 24 hours.</p>
+      
+      <div style="margin-bottom:25px">
+        <h4 style="font-size:16px;text-transform:uppercase;color:#222;margin-bottom:10px"><i class="fas fa-map-marker-alt" style="color:#0066ff;margin-right:10px"></i> Experience Center</h4>
+        <p style="color:#666;padding-left:25px">107 Sunset Blvd., Beverly Hills, CA 90210</p>
+      </div>
+
+      <div style="margin-bottom:25px">
+        <h4 style="font-size:16px;text-transform:uppercase;color:#222;margin-bottom:10px"><i class="fas fa-phone-alt" style="color:#0066ff;margin-right:10px"></i> Call Us</h4>
+        <p style="color:#666;padding-left:25px">1-800-567-0123</p>
+      </div>
+
+      <div style="margin-bottom:25px">
+        <h4 style="font-size:16px;text-transform:uppercase;color:#222;margin-bottom:10px"><i class="fas fa-envelope" style="color:#0066ff;margin-right:10px"></i> Email Support</h4>
+        <p style="color:#666;padding-left:25px">info@smartsecurity.com</p>
+      </div>
+
+      <div style="margin-bottom:25px">
+        <h4 style="font-size:16px;text-transform:uppercase;color:#222;margin-bottom:10px"><i class="fas fa-clock" style="color:#0066ff;margin-right:10px"></i> Office Hours</h4>
+        <p style="color:#666;padding-left:25px">Monday - Friday: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 4:00 PM<br>Sunday: Emergency Support Only</p>
+      </div>
+
+      <div style="margin-bottom:25px">
+        <h4 style="font-size:16px;text-transform:uppercase;color:#222;margin-bottom:10px"><i class="fas fa-share-alt" style="color:#0066ff;margin-right:10px"></i> Follow Us</h4>
+        <div style="padding-left:25px;display:flex;gap:12px">
+          <a href="404.html" style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#f0f0f0;color:#333;transition:all .3s"><i class="fab fa-facebook-f"></i></a>
+          <a href="404.html" style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#f0f0f0;color:#333;transition:all .3s"><i class="fab fa-twitter"></i></a>
+          <a href="404.html" style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#f0f0f0;color:#333;transition:all .3s"><i class="fab fa-instagram"></i></a>
+          <a href="404.html" style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:#f0f0f0;color:#333;transition:all .3s"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal-right" style="background:#f8f8f8;padding:40px;border-radius:8px;box-shadow:0 5px 20px rgba(0,0,0,.05);border-top:4px solid #0066ff">
+      <h3 style="font-size:22px;font-weight:700;color:#222;margin-bottom:20px;text-align:center">Consultation Form</h3>
+      <form onsubmit="event.preventDefault();alert('Thank you! Our security team will contact you shortly.')">
+        <div style="margin-bottom:15px">
+          <label style="font-size:13px;font-weight:600;color:#555;display:block;margin-bottom:5px">Full Name *</label>
+          <input type="text" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:4px">
+        </div>
+        <div style="margin-bottom:15px">
+          <label style="font-size:13px;font-weight:600;color:#555;display:block;margin-bottom:5px">Email Address *</label>
+          <input type="email" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:4px">
+        </div>
+        <div style="margin-bottom:15px">
+          <label style="font-size:13px;font-weight:600;color:#555;display:block;margin-bottom:5px">Property Type *</label>
+          <select required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:4px">
+            <option>Residential Home</option>
+            <option>Commercial Office</option>
+            <option>Industrial Facility</option>
+          </select>
+        </div>
+        <div style="margin-bottom:20px">
+          <label style="font-size:13px;font-weight:600;color:#555;display:block;margin-bottom:5px">Message / Security Needs</label>
+          <textarea rows="4" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:4px" placeholder="Tell us about your property..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;padding:12px;font-size:14px"><i class="fas fa-paper-plane"></i> Submit Request</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section style="padding:80px 0;background:#f8f8f8">
+  <div class="container">
+    <h2 class="section-heading reveal">Find <span>Us</span></h2>
+    <div style="border-radius:8px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.1);margin-bottom:40px">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.1!2d-118.4!3d34.07!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzTCsDA0JzEyLjAiTiAxMTjCsDI0JzAwLjAiVw!5e0!3m2!1sen!2sus!4v1" width="100%" height="400" style="border:0;display:block" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+    <div class="about-features">
+      <div class="about-feature reveal">
+        <div class="icon"><i class="fas fa-bolt"></i></div>
+        <h4>Emergency Response</h4>
+        <p>Our average emergency response time is under 30 minutes for monitored properties across Los Angeles County.</p>
+      </div>
+      <div class="about-feature reveal reveal-delay-1">
+        <div class="icon"><i class="fas fa-map-pin"></i></div>
+        <h4>Local Installation Teams</h4>
+        <p>We have dedicated installation teams in Los Angeles, San Diego, San Francisco, Sacramento, and Orange County.</p>
+      </div>
+      <div class="about-feature reveal reveal-delay-2">
+        <div class="icon"><i class="fas fa-video"></i></div>
+        <h4>Virtual Consultations</h4>
+        <p>Can't visit in person? Book a free video consultation with our security architects from the comfort of your home.</p>
+      </div>
+      <div class="about-feature reveal reveal-delay-3">
+        <div class="icon"><i class="fas fa-shield-alt"></i></div>
+        <h4>Free Site Survey</h4>
+        <p>Every project begins with a complimentary on-site assessment to map vulnerabilities and design your custom layout.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter-section">
+  <div class="container">
+    <h2 class="reveal">Stay <span>Connected</span></h2>
+    <p class="reveal reveal-delay-1">Subscribe to our newsletter for exclusive security tips, product launches, and special offers.</p>
+    <form class="newsletter-form reveal reveal-delay-2">
+      <input type="email" placeholder="Enter your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<div id="footer"></div>
+<script>renderFooter();</script>
+<script src="js/script.js"></script>
+</body>
+</html>

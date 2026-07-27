@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Users - Admin - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section class="dashboard-page admin-panel" style="min-height:100vh">
+  <div class="dash-body" style="min-height:100vh">
+
+    <aside class="dash-sidebar" style="top:0;height:100vh">
+      <div class="dash-sidebar-header">
+        <h3><i class="fas fa-shield-alt"></i> Admin Panel</h3>
+        <p>Security Solutions Management</p>
+      </div>
+      <div class="dash-mobile-close">
+        <h4>Menu</h4>
+        <button aria-label="Close"><i class="fas fa-times"></i></button>
+      </div>
+      <ul>
+        <li><a href="admin-dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+        <li><a href="admin-inventory.html"><i class="fas fa-shield-halved"></i> Solutions Catalog</a></li>
+        <li><a href="admin-inquiries.html"><i class="fas fa-envelope"></i> Inquiries</a></li>
+        <li class="active"><a href="admin-users.html"><i class="fas fa-users"></i> Users</a></li>
+        <li><a href="admin-reports.html"><i class="fas fa-chart-bar"></i> Reports</a></li>
+        <li><a href="admin-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+      </ul>
+      <div class="dash-sidebar-divider"></div>
+      <ul>
+        <li class="dash-logout"><a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="dash-main">
+
+      <div class="dash-top-bar">
+          <button class="dash-mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+        <h2>User <span>Management</span></h2>
+        <div style="display:flex;gap:10px">
+          <button class="btn-dash btn-dash-primary btn-dash-sm" onclick="window.location.href='404.html'"><i class="fas fa-user-plus"></i> Add User</button>
+        </div>
+      </div>
+
+      <div class="dash-stats">
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-users"></i></div>
+          <div>
+            <h3>1,847</h3>
+            <p>Total Users</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-user-check"></i></div>
+          <div>
+            <h3>1,203</h3>
+            <p>Active</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-user-clock"></i></div>
+          <div>
+            <h3>432</h3>
+            <p>New This Month</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon"><i class="fas fa-user-slash"></i></div>
+          <div>
+            <h3>212</h3>
+            <p>Suspended</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-table-wrap">
+        <table class="dash-table">
+          <thead>
+            <tr>
+              <th>User</th>
+              <th>Email</th>
+              <th>Role</th>
+              <th>Joined</th>
+              <th>Orders</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="User">Michael Torres</td>
+              <td data-label="Email">michael.t@email.com</td>
+              <td data-label="Role">Customer</td>
+              <td data-label="Joined">Nov 2024</td>
+              <td data-label="Orders">3</td>
+              <td data-label="Status"><span class="dash-badge approved">Active</span></td>
+            </tr>
+            <tr>
+              <td data-label="User">Sarah Johnson</td>
+              <td data-label="Email">sarah.j@email.com</td>
+              <td data-label="Role">Customer</td>
+              <td data-label="Joined">Jan 2025</td>
+              <td data-label="Orders">1</td>
+              <td data-label="Status"><span class="dash-badge approved">Active</span></td>
+            </tr>
+            <tr>
+              <td data-label="User">Admin User</td>
+              <td data-label="Email">admin@smart security.com</td>
+              <td data-label="Role">Admin</td>
+              <td data-label="Joined">Jan 2024</td>
+              <td data-label="Orders">—</td>
+              <td data-label="Status"><span class="dash-badge approved">Active</span></td>
+            </tr>
+            <tr>
+              <td data-label="User">James Wilson</td>
+              <td data-label="Email">j.wilson@email.com</td>
+              <td data-label="Role">Customer</td>
+              <td data-label="Joined">Mar 2025</td>
+              <td data-label="Orders">2</td>
+              <td data-label="Status"><span class="dash-badge sold">Suspended</span></td>
+            </tr>
+            <tr>
+              <td data-label="User">Lisa Park</td>
+              <td data-label="Email">lisa.park@email.com</td>
+              <td data-label="Role">Customer</td>
+              <td data-label="Joined">Apr 2025</td>
+              <td data-label="Orders">1</td>
+              <td data-label="Status"><span class="dash-badge approved">Active</span></td>
+            </tr>
+            <tr>
+              <td data-label="User">David Kim</td>
+              <td data-label="Email">david.k@email.com</td>
+              <td data-label="Role">Customer</td>
+              <td data-label="Joined">Jun 2025</td>
+              <td data-label="Orders">0</td>
+              <td data-label="Status"><span class="dash-badge pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td data-label="User">Emily Chen</td>
+              <td data-label="Email">emily.c@email.com</td>
+              <td data-label="Role">Customer</td>
+              <td data-label="Joined">Feb 2025</td>
+              <td data-label="Orders">1</td>
+              <td data-label="Status"><span class="dash-badge approved">Active</span></td>
+            </tr>
+            <tr>
+              <td data-label="User">Mark Rivera</td>
+              <td data-label="Email">mark.r@email.com</td>
+              <td data-label="Role">Customer</td>
+              <td data-label="Joined">Aug 2024</td>
+              <td data-label="Orders">4</td>
+              <td data-label="Status"><span class="dash-badge approved">Active</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </main>
+
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

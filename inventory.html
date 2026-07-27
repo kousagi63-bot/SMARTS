@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solutions Catalog - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="header"></div>
+<script src="js/components.js"></script>
+<script>renderHeader('shop');</script>
+
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Solutions <span>Catalog</span></h1>
+    <p>Browse through the high-performance smart security hardware and packages we offer.</p>
+    <div class="breadcrumb"><a href="index.html">Home</a> Catalog</div>
+  </div>
+</section>
+
+<section class="shop-section">
+  <div class="container" style="display:grid;grid-template-columns:1fr 3fr;gap:30px">
+    <!-- Sidebar Filters -->
+    <div class="search-widget" style="background:#fff;padding:25px;border-radius:8px;box-shadow:0 5px 20px rgba(0,0,0,.05);height:fit-content;border-top:4px solid #0066ff">
+      <h3 style="margin-bottom:15px;font-size:18px"><i class="fas fa-filter"></i> Filters</h3>
+      <div style="margin-bottom:15px">
+        <label style="font-weight:600;display:block;margin-bottom:5px;font-size:13px">Device Category</label>
+        <select style="width:100%;padding:8px;border:1px solid #ddd;border-radius:4px">
+          <option>All Categories</option>
+          <option>Surveillance Cameras</option>
+          <option>Biometric Locks</option>
+          <option>Contact Sensors</option>
+          <option>Central Control Panels</option>
+        </select>
+      </div>
+      <div style="margin-bottom:15px">
+        <label style="font-weight:600;display:block;margin-bottom:5px;font-size:13px">Brand Partner</label>
+        <select style="width:100%;padding:8px;border:1px solid #ddd;border-radius:4px">
+          <option>All Brands</option>
+          <option>Honeywell</option>
+          <option>Bosch</option>
+          <option>Axis</option>
+          <option>Hikvision</option>
+          <option>Ring</option>
+        </select>
+      </div>
+      <button class="btn btn-primary" style="width:100%;padding:10px;font-size:13px" onclick="alert('Filtering applied')">Apply Filter</button>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="shop-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+      <div class="vehicle-card">
+        <div class="vehicle-card-img">
+          <img src="image/pic1.webp" alt="AI Outdoor Camera">
+        </div>
+        <div class="vehicle-card-body">
+          <h3>AI Outdoor Smart Camera</h3>
+          <div class="meta">4K HDR, night vision</div>
+          <div class="price">$249</div>
+        </div>
+      </div>
+      <div class="vehicle-card">
+        <div class="vehicle-card-img">
+          <img src="image/pic2.webp" alt="Biometric Deadbolt">
+        </div>
+        <div class="vehicle-card-body">
+          <h3>Smart Fingerprint Lock</h3>
+          <div class="meta">Biometric, encryption</div>
+          <div class="price">$299</div>
+        </div>
+      </div>
+      <div class="vehicle-card">
+        <div class="vehicle-card-img">
+          <img src="image/pic3.webp" alt="7 Inch Control Panel">
+        </div>
+        <div class="vehicle-card-body">
+          <h3>Central Touchscreen Hub</h3>
+          <div class="meta">7 inch screen, cellular back</div>
+          <div class="price">$199</div>
+        </div>
+      </div>
+      <div class="vehicle-card">
+        <div class="vehicle-card-img">
+          <img src="image/pic4.webp" alt="HD Video Doorbell">
+        </div>
+        <div class="vehicle-card-body">
+          <h3>2K HD Video Doorbell</h3>
+          <div class="meta">2-way talk, cloud logging</div>
+          <div class="price">$149</div>
+        </div>
+      </div>
+      <div class="vehicle-card">
+        <div class="vehicle-card-img">
+          <img src="image/pic5.webp" alt="Window Sensors 4-Pack">
+        </div>
+        <div class="vehicle-card-body">
+          <h3>Window Contact Sensors</h3>
+          <div class="meta">Wireless, adhesive back</div>
+          <div class="price">$89</div>
+        </div>
+      </div>
+      <div class="vehicle-card">
+        <div class="vehicle-card-img">
+          <img src="image/pic6.webp" alt="LED Floodlight Camera">
+        </div>
+        <div class="vehicle-card-body">
+          <h3>Outdoor Floodlight Kit</h3>
+          <div class="meta">LED, siren trigger</div>
+          <div class="price">$149</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div id="footer"></div>
+<script>renderFooter();</script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Orders - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section class="dashboard-page" style="min-height:100vh">
+  <div class="dash-body" style="min-height:100vh">
+
+    <aside class="dash-sidebar" style="top:0;height:100vh">
+      <div class="dash-sidebar-header">
+        <h3><i class="fas fa-columns"></i> Dashboard</h3>
+        <p>User Account</p>
+      </div>
+      <div class="dash-mobile-close">
+        <h4>Menu</h4>
+        <button aria-label="Close"><i class="fas fa-times"></i></button>
+      </div>
+      <ul>
+        <li><a href="user-dashboard.html"><i class="fas fa-home"></i> Overview</a></li>
+        <li><a href="user-profile.html"><i class="fas fa-user"></i> My Profile</a></li>
+        <li class="active"><a href="user-orders.html"><i class="fas fa-shopping-bag"></i> My Orders</a></li>
+        <li><a href="user-saved-vehicles.html"><i class="fas fa-heart"></i> Saved Security Systems</a></li>
+        <li><a href="user-test-drives.html"><i class="fas fa-calendar-check"></i> Security Consultations</a></li>
+        <li><a href="user-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+      </ul>
+      <div class="dash-sidebar-divider"></div>
+      <ul>
+        <li class="dash-logout"><a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="dash-main">
+
+      <div class="dash-top-bar">
+          <button class="dash-mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+        <h2>My <span>Orders</span></h2>
+        <div class="dash-date"><i class="fas fa-calendar-alt"></i> Saturday, July 4, 2026</div>
+      </div>
+
+      <div class="dash-subnav">
+        <a href="404.html" class="active">All Orders</a>
+        <a href="404.html">Completed</a>
+        <a href="404.html">Processing</a>
+        <a href="404.html">Cancelled</a>
+      </div>
+
+      <div class="dash-order">
+        <div class="dash-order-img">
+          <img src="image/pic1.webp" alt="Honeywell 328i">
+        </div>
+        <div class="dash-order-info">
+          <h4>Home Shield Starter Pack</h4>
+          <p>Order #ORD-2026-0042 &middot; Placed Jan 15, 2026</p>
+        </div>
+        <div style="text-align:right">
+          <div class="dash-order-price">$18,500</div>
+          <span class="dash-order-status completed">Completed</span>
+        </div>
+      </div>
+
+      <div class="dash-order">
+        <div class="dash-order-img">
+          <img src="image/pic2.webp" alt="Nissan GT-R">
+        </div>
+        <div class="dash-order-info">
+          <h4>Premium Perimeter Defense Kit</h4>
+          <p>Order #ORD-2026-0038 &middot; Placed Jan 5, 2026</p>
+        </div>
+        <div style="text-align:right">
+          <div class="dash-order-price">$99,590</div>
+          <span class="dash-order-status processing">Processing</span>
+        </div>
+      </div>
+
+      <div class="dash-order">
+        <div class="dash-order-img">
+          <img src="image/pic3.webp" alt="Hikvision Boxster">
+        </div>
+        <div class="dash-order-info">
+          <h4>2009 Hikvision Boxster Base</h4>
+          <p>Order #ORD-2025-1189 &middot; Placed Nov 22, 2025</p>
+        </div>
+        <div style="text-align:right">
+          <div class="dash-order-price">$24,800</div>
+          <span class="dash-order-status completed">Completed</span>
+        </div>
+      </div>
+
+      <div class="dash-order">
+        <div class="dash-order-img">
+          <img src="image/pic4.webp" alt="Hikvision Cayman">
+        </div>
+        <div class="dash-order-info">
+          <h4>2021 Hikvision 718 Cayman GTS 4.0</h4>
+          <p>Order #ORD-2025-1120 &middot; Placed Oct 8, 2025</p>
+        </div>
+        <div style="text-align:right">
+          <div class="dash-order-price">$89,200</div>
+          <span class="dash-order-status cancelled">Cancelled</span>
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

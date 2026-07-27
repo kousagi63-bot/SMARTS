@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings - SMARTS Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section class="dashboard-page" style="min-height:100vh">
+  <div class="dash-body" style="min-height:100vh">
+
+    <aside class="dash-sidebar" style="top:0;height:100vh">
+      <div class="dash-sidebar-header">
+        <h3><i class="fas fa-columns"></i> Dashboard</h3>
+        <p>User Account</p>
+      </div>
+      <div class="dash-mobile-close">
+        <h4>Menu</h4>
+        <button aria-label="Close"><i class="fas fa-times"></i></button>
+      </div>
+      <ul>
+        <li><a href="user-dashboard.html"><i class="fas fa-home"></i> Overview</a></li>
+        <li><a href="user-profile.html"><i class="fas fa-user"></i> My Profile</a></li>
+        <li><a href="user-orders.html"><i class="fas fa-shopping-bag"></i> My Orders</a></li>
+        <li><a href="user-saved-vehicles.html"><i class="fas fa-heart"></i> Saved Security Systems</a></li>
+        <li><a href="user-test-drives.html"><i class="fas fa-calendar-check"></i> Security Consultations</a></li>
+        <li class="active"><a href="user-settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+      </ul>
+      <div class="dash-sidebar-divider"></div>
+      <ul>
+        <li class="dash-logout"><a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+      </ul>
+    </aside>
+
+    <main class="dash-main">
+
+      <div class="dash-top-bar">
+          <button class="dash-mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+        <h2>Account <span>Settings</span></h2>
+        <div class="dash-date"><i class="fas fa-calendar-alt"></i> Saturday, July 4, 2026</div>
+      </div>
+
+      <div class="dash-form-card">
+        <h4><i class="fas fa-lock"></i> Change Password</h4>
+        <div class="dash-form-group">
+          <label>Current Password</label>
+          <input type="password" id="curPass" placeholder="Enter current password">
+        </div>
+        <div class="dash-form-row">
+          <div class="dash-form-group">
+            <label>New Password</label>
+            <input type="password" id="newPass" placeholder="Enter new password">
+          </div>
+          <div class="dash-form-group">
+            <label>Confirm New Password</label>
+            <input type="password" id="confPass" placeholder="Confirm new password">
+          </div>
+        </div>
+        <div class="dash-form-actions">
+          <button class="btn-dash btn-dash-primary" onclick="updatePassword()"><i class="fas fa-key"></i> Update Password</button>
+        </div>
+        <div id="pass-error" style="color:#c00;font-size:14px;margin-top:10px;text-align:center;display:none">Please enter all consultation details.</div>
+      </div>
+
+      <div class="dash-form-card">
+        <h4><i class="fas fa-bell"></i> Notifications</h4>
+        <div class="dash-toggle-group">
+          <div class="dash-toggle-info">
+            <h5>Email Notifications</h5>
+            <p>Receive order updates and confirmations via email</p>
+          </div>
+          <label class="dash-toggle">
+            <input type="checkbox" checked>
+            <span class="dash-toggle-slider"></span>
+          </label>
+        </div>
+        <div class="dash-toggle-group">
+          <div class="dash-toggle-info">
+            <h5>Price Drop Alerts</h5>
+            <p>Get notified when a saved security system drops in price</p>
+          </div>
+          <label class="dash-toggle">
+            <input type="checkbox" checked>
+            <span class="dash-toggle-slider"></span>
+          </label>
+        </div>
+        <div class="dash-toggle-group">
+          <div class="dash-toggle-info">
+            <h5>Promotional Offers</h5>
+            <p>Receive deals, promotions, and special offers</p>
+          </div>
+          <label class="dash-toggle">
+            <input type="checkbox">
+            <span class="dash-toggle-slider"></span>
+          </label>
+        </div>
+        <div class="dash-toggle-group">
+          <div class="dash-toggle-info">
+            <h5>SMS Updates</h5>
+            <p>Get text message updates for security consultation schedules</p>
+          </div>
+          <label class="dash-toggle">
+            <input type="checkbox" checked>
+            <span class="dash-toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="dash-form-card">
+        <h4><i class="fas fa-trash-alt"></i> Danger Zone</h4>
+        <p style="font-size:14px;color:#888;margin-bottom:15px">Permanently delete your account and all associated data. This action cannot be undone.</p>
+        <div class="dash-form-group">
+          <label>Type "DELETE" to confirm</label>
+          <input type="text" id="deleteConfirm" placeholder="Type DELETE to confirm">
+        </div>
+        <div class="dash-form-actions">
+          <button class="btn-dash btn-dash-danger" onclick="deleteAccount()"><i class="fas fa-exclamation-triangle"></i> Delete My Account</button>
+        </div>
+        <div id="delete-error" style="color:#c00;font-size:14px;margin-top:10px;text-align:center;display:none">Please enter all consultation details.</div>
+      </div>
+
+    </main>
+
+  </div>
+</section>
+
+<script>
+function updatePassword() {
+  var fields = ['curPass','newPass','confPass'];
+  var allFilled = fields.every(function(id) {
+    return document.getElementById(id).value.trim() !== '';
+  });
+  if (allFilled) {
+    window.location.href = '404.html';
+  } else {
+    document.getElementById('pass-error').style.display = 'block';
+  }
+}
+function deleteAccount() {
+  var val = document.getElementById('deleteConfirm').value.trim();
+  if (val === 'DELETE') {
+    window.location.href = '404.html';
+  } else {
+    document.getElementById('delete-error').style.display = 'block';
+  }
+}
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>
