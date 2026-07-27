@@ -1,22 +1,6 @@
 function renderHeader(currentPage) {
   var headerHTML = `
 <div class="fixed-header">
-<div class="top-bar">
-  <div class="container">
-    <div class="top-bar-left">
-      <a href="404.html"><i class="fas fa-phone-alt"></i>1-800-567-0123</a>
-      <span class="top-bar-divider">|</span>
-      <a href="404.html"><i class="fas fa-map-marker-alt"></i>107 SUNSET BLVD., BEVERLY HILLS, CA 90210</a>
-    </div>
-    <div class="top-bar-right">
-      <a href="login.html"><i class="fas fa-user"></i> Login</a>
-      <span class="top-bar-divider">|</span>
-      <a href="404.html"><i class="fas fa-shopping-cart"></i> Cart (0)</a>
-      <span class="top-bar-divider">|</span>
-      <a href="404.html">Languages <i class="fas fa-chevron-down"></i></a>
-    </div>
-  </div>
-</div>
 
 <header>
   <div class="container">

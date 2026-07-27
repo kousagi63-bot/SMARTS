@@ -43,7 +43,7 @@ nav>ul>li:hover>.dropdown{opacity:1;visibility:visible;transform:translateY(0)}
 .cart-icon{position:relative;margin-left:10px;padding:8px 15px;background:#0066ff;color:#fff;border-radius:4px;font-size:14px;transition:background .3s}
 .cart-icon:hover{background:#0052cc}
 .cart-icon span{background:#fff;color:#0066ff;border-radius:50%;padding:1px 6px;font-size:11px;font-weight:700;margin-left:5px}
-.mobile-toggle{display:none;background:none;border:none;font-size:28px;color:#222;cursor:pointer;padding:5px}
+.mobile-toggle{display:none;background:none;border:none;font-size:28px;color:#222;cursor:pointer;padding:5px;transition:none;animation:none}
 
 /* ===== FLOATING PARTICLES IN HERO ===== */
 .hero-particles{position:absolute;top:0;left:0;width:100%;height:100%;overflow:hidden;z-index:1;pointer-events:none}
@@ -887,7 +887,7 @@ footer .social-links a:hover{transform:translateY(-3px) rotate(360deg);backgroun
 header{background:#fff}
 header .container{height:auto;padding:12px 15px}
 .logo img{max-height:36px}
-.mobile-toggle{display:flex;align-items:center;justify-content:center;background:none;border:none;font-size:24px;color:#222;cursor:pointer;padding:8px 10px;z-index:1002;position:relative}
+.mobile-toggle{display:flex;align-items:center;justify-content:center;background:none;border:none;font-size:24px;color:#222;cursor:pointer;padding:8px 10px;z-index:1002;position:relative;transition:none;animation:none;opacity:1}
 nav{position:fixed;top:0;left:-100%;width:280px;height:100vh;height:100dvh;background:#fff;flex-direction:column;padding:80px 0 20px;transition:left .4s;box-shadow:2px 0 20px rgba(0,0,0,.2);z-index:1001;overflow-y:auto}
 nav .nav-close{display:none}
 nav.open{left:0}
