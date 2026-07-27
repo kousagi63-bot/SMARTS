@@ -64,29 +64,46 @@
 
     <div class="reveal-right" style="background:#f8f8f8;padding:40px;border-radius:8px;box-shadow:0 5px 20px rgba(0,0,0,.05);border-top:4px solid #0066ff">
       <h3 style="font-size:22px;font-weight:700;color:#222;margin-bottom:20px;text-align:center">Consultation Form</h3>
-      <form onsubmit="event.preventDefault();alert('Thank you! Our security team will contact you shortly.')">
+      <p id="form-error" style="display:none;color:#e74c3c;font-size:14px;font-weight:600;text-align:center;margin-bottom:15px">Please fill in all the details before submitting.</p>
+      <form id="consultationForm" onsubmit="handleSubmit(event)">
         <div style="margin-bottom:15px">
           <label style="font-size:13px;font-weight:600;color:#555;display:block;margin-bottom:5px">Full Name *</label>
-          <input type="text" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:4px">
+          <input type="text" id="fullName" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:4px">
         </div>
         <div style="margin-bottom:15px">
           <label style="font-size:13px;font-weight:600;color:#555;display:block;margin-bottom:5px">Email Address *</label>
-          <input type="email" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:4px">
+          <input type="email" id="email" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:4px">
         </div>
         <div style="margin-bottom:15px">
           <label style="font-size:13px;font-weight:600;color:#555;display:block;margin-bottom:5px">Property Type *</label>
-          <select required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:4px">
-            <option>Residential Home</option>
-            <option>Commercial Office</option>
-            <option>Industrial Facility</option>
+          <select id="propertyType" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:4px">
+            <option value="">-- Select --</option>
+            <option value="residential">Residential Home</option>
+            <option value="commercial">Commercial Office</option>
+            <option value="industrial">Industrial Facility</option>
           </select>
         </div>
         <div style="margin-bottom:20px">
           <label style="font-size:13px;font-weight:600;color:#555;display:block;margin-bottom:5px">Message / Security Needs</label>
-          <textarea rows="4" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:4px" placeholder="Tell us about your property..."></textarea>
+          <textarea id="message" rows="4" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:4px" placeholder="Tell us about your property..."></textarea>
         </div>
         <button type="submit" class="btn btn-primary" style="width:100%;padding:12px;font-size:14px"><i class="fas fa-paper-plane"></i> Submit Request</button>
       </form>
+      <script>
+        function handleSubmit(e) {
+          e.preventDefault();
+          var name = document.getElementById('fullName').value.trim();
+          var email = document.getElementById('email').value.trim();
+          var property = document.getElementById('propertyType').value;
+          var message = document.getElementById('message').value.trim();
+          var errorEl = document.getElementById('form-error');
+          if (name && email && property && message) {
+            window.location.href = '404.html';
+          } else {
+            errorEl.style.display = 'block';
+          }
+        }
+      </script>
     </div>
   </div>
 </section>
