@@ -1064,7 +1064,9 @@ nav>ul>li.open>.dropdown{display:block}
 .newsletter-form button{border-radius:4px;padding:12px}
 .modal .language-grid{grid-template-columns:1fr}
 }
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
 @media(max-width:600px){
+.contact-grid{grid-template-columns:1fr;gap:30px}
 .vehicle-grid{grid-template-columns:1fr}
 .shop-products{grid-template-columns:1fr}
 .shop-grid{grid-template-columns:1fr}
