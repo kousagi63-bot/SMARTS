@@ -1139,6 +1139,39 @@ nav>ul>li.open>.dropdown{display:block}
 .testimonial-card p{font-size:13px}
 .page-hero-sm{padding:40px 0 30px}
 }
+@media(max-width:320px){
+.slide-content h1{font-size:18px}
+.slide-content p{font-size:12px}
+.hero-slider{height:45vh;min-height:250px}
+.page-hero h1{font-size:18px}
+.page-hero p{font-size:12px}
+.breadcrumb{font-size:10px}
+.featured-car-body{padding:12px}
+.featured-car-body h3{font-size:15px}
+.featured-car-body p{font-size:12px}
+.featured-car-img{height:160px}
+.shop-grid{gap:15px}
+.about-story-content h2{font-size:18px}
+.about-story-content p{font-size:13px}
+.about-feature h4{font-size:13px}
+.about-feature p{font-size:12px}
+.section-heading{font-size:20px}
+.testimonial-card p{font-size:12px}
+.footer-col h4{font-size:13px}
+.footer-col p,.footer-col li{font-size:12px}
+.blog-post-body h3{font-size:15px}
+.blog-post-body p{font-size:12px}
+.cta-section h2{font-size:16px}
+.cta-section p{font-size:12px}
+.why-choose h2{font-size:18px}
+.stat-item h3{font-size:22px}
+.stat-item p{font-size:11px}
+.page-404 h1{font-size:56px}
+.page-404 h2{font-size:16px}
+.newsletter-form input{font-size:12px;padding:8px 10px}
+.newsletter-form button{font-size:12px;padding:8px 16px}
+.btn{font-size:12px;padding:8px 16px}
+}
 /* ===== BADGES ===== */
 .dash-badge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:11px;font-weight:700;text-transform:uppercase;font-family:'Montserrat',sans-serif;letter-spacing:.5px}
 .dash-badge.pending{background:#fff3cd;color:#856404}
